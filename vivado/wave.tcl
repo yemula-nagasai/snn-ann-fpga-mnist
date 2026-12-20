@@ -1,6 +1,6 @@
 # wave.tcl -- waveform for the paper (latency + function), any core.
 # Use inside a BEHAVIORAL simulation of tb_power:
-#   Flow Navigator -> Run Simulation -> Run Behavioral Simulation
+#   Flow Navigator -> Run Simulation -> Run Behavioral Simulation 
 #   then:  source .../m784/vivado/wave.tcl
 # It shows: button press, start, busy (latency window), FSM state,
 # time step / group counters, done pulse, predicted digit and LEDs,
