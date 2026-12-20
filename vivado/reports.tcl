@@ -4,7 +4,7 @@
 # implementation and saif_record.tcl:
 #     source C:/rsd_lab/m784/vivado/reports.tcl
 # The reports go to <m784>/reports/<project name>/
-#=============================================================================
+#============================================================================
 set here [file dirname [file normalize [info script]]]
 set root [file dirname $here]
 set pname [get_property NAME [current_project]]
