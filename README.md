@@ -70,4 +70,4 @@ The digit is shown on the 7-segment display and LEDs; BTNC re-classifies the sto
 **4. Retrain (optional):** run `colab/train_784.py` in Google Colab and copy the new `out784/` folder.
 
 ## Authors
-Yemula NagaSai and Dr. Sumit Saha — Dept. of ECE, NIT Rourkela, India.
+Yemula NagaSai, MTech VLSI Design & Embedded Systems, Dept. of ECE, NIT Rourkela, India.
