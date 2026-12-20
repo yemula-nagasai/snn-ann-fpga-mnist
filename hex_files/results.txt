@@ -1,0 +1,34 @@
+device: cpu
+train:  56257 images  (MNIST 55000, sklearn 1257)
+val  :   5180 images  (MNIST 5000, sklearn 180)
+test :  10360 images  (MNIST 10000, sklearn 360)
+
+=== SNN loaded from /tmp/models_final.pt ===
+
+SNN accuracy (bit-exact FPGA model, test images):
+  32 steps          : all  98.50%   MNIST  98.55%   sklearn  97.22%
+  early exit        : all  98.48%   MNIST  98.56%   sklearn  96.39%
+  early exit setting: min 2 steps, margin 128 (= 2.00), chosen on 5180 validation images
+  average steps 2.60 of 32; stop at <= 8 steps: 99.0%
+  fixed  4 steps    : all  98.28%   MNIST  98.36%   sklearn  96.11%
+  fixed  8 steps    : all  98.54%   MNIST  98.57%   sklearn  97.78%
+  fixed 16 steps    : all  98.43%   MNIST  98.48%   sklearn  96.94%
+  spikes per step: inputs 101.6 of 784 (13.0%), hidden 41.9 of 256 (16.4%)
+  largest |V| hidden 38624 (20-bit ok), output 18776 (24-bit ok)
+
+SNN cycles per image (test set average, 100 MHz):
+  base      :    6546636.0 cycles =   65466.36 us
+  P         :      35212.0 cycles =     352.12 us
+  P+E       :       6581.2 cycles =      65.81 us
+  P+E+M     :       6581.2 cycles =      65.81 us
+  P+E+M+EE  :        395.7 cycles =       3.96 us
+
+=== ANN loaded from /tmp/models_final.pt ===
+ANN accuracy (bit-exact FPGA model): all  98.70%   MNIST  98.77%   sklearn  96.67%
+ANN cycles per image: 6576 = 65.76 us (32 DSP lanes)
+
+writing hex files ...
+Tera Term files: mnist_digit0.bin -> SNN 0, ANN 0, mnist_digit1.bin -> SNN 1, ANN 1, mnist_digit2.bin -> SNN 2, ANN 2, mnist_digit3.bin -> SNN 3, ANN 3, mnist_digit4.bin -> SNN 4, ANN 4, mnist_digit5.bin -> SNN 5, ANN 5, mnist_digit6.bin -> SNN 6, ANN 6, mnist_digit7.bin -> SNN 7, ANN 7, mnist_digit8.bin -> SNN 8, ANN 8, mnist_digit9.bin -> SNN 9, ANN 9, sklearn_digit0.bin -> SNN 0, ANN 0, sklearn_digit1.bin -> SNN 1, ANN 1, sklearn_digit2.bin -> SNN 2, ANN 2, sklearn_digit3.bin -> SNN 3, ANN 3, sklearn_digit4.bin -> SNN 4, ANN 4, sklearn_digit5.bin -> SNN 5, ANN 5, sklearn_digit6.bin -> SNN 6, ANN 6, sklearn_digit7.bin -> SNN 7, ANN 9, sklearn_digit8.bin -> SNN 8, ANN 8, sklearn_digit9.bin -> SNN 9, ANN 9
+
+testbench set (1000 images): SNN 983 correct, ANN 983 correct, SNN avg 395.1 cycles
+total time 11s
