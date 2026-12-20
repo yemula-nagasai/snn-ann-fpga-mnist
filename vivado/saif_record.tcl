@@ -1,4 +1,4 @@
-#=============================================================================
+#============================================================================
 # saif_record.tcl -- records the switching activity (SAIF) while the core is
 # busy (LED[15] = 1) in the POST-IMPLEMENTATION functional simulation.
 #
